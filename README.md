@@ -25,5 +25,4 @@
 [![](https://visitcount.itsvg.in/api?id=Rhekuamink&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-  [![Rhoda's GitHub stats](https://github-readme-stats.vercel.app/api?username=rhekuamink)](https://github.com/rhodainkoom/github-readme-stats)
 
