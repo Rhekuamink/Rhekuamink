@@ -2,10 +2,12 @@
 
   🌱 Biochemistry degree with industry experience in pharmaceutical, food and drug standard regulation and food processing
   
-  👯 Studying Computer Science at Northeastern Illinois University
+  👯 Studying Computer Science at Northeastern Illinois University excited to learn and apply AI/ML and data science in pharmaceutical 
 
   
-  Hi I am Rhoda!<br><br>I have a biochemistry degree with industry experience in <br>pharmaceutical, food and drug standard regulation <br>and food processing
+
+  
+ 
 
 
   ## 🌐 Socials:
